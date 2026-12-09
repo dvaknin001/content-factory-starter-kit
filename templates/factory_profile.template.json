@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "project_name": "",
+  "owner": "",
+  "niche": {
+    "broad_umbrella": "",
+    "front_door_wedge": "",
+    "content_pillars": [],
+    "target_audience": ""
+  },
+  "funnel": {
+    "primary_goal": "",
+    "offer_summary": "",
+    "primary_platform": "instagram_reels",
+    "secondary_platforms": [],
+    "existing_handle": "",
+    "starting_fresh": true
+  },
+  "research_targets": {
+    "min_views_threshold": 1000000,
+    "pilot_video_count": 40,
+    "target_video_count": 500,
+    "target_creator_count": 40
+  },
+  "compute_and_ai_stack": {
+    "mode": "local_first",
+    "os": "",
+    "gpu": "",
+    "vram_gb": 0,
+    "transcription_engine": "whisperx",
+    "local_vision_model": "",
+    "local_text_model": "",
+    "cloud_apis": [],
+    "creative_tools": [],
+    "ig_collection_method": "curated_yt_dlp"
+  },
+  "filming_gear": {
+    "cameras": [],
+    "camera_angles": 1,
+    "microphone": "",
+    "recording_color_profile": "rec709",
+    "needs_log_lut": false,
+    "test_log_later": false
+  },
+  "brand": {
+    "has_existing_brand": false,
+    "aesthetic_vibe": "",
+    "colors": {
+      "primary": "",
+      "secondary": "",
+      "accent": "",
+      "background": "",
+      "text": ""
+    },
+    "caption_style": "",
+    "voice_tone": "",
+    "banned_phrases": [
+      "hey guys",
+      "what's up guys",
+      "in this video"
+    ],
+    "reference_creators": []
+  },
+  "interface_preference": "web_dashboard_and_cli"
+}
